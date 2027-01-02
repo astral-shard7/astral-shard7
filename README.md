@@ -1,6 +1,6 @@
-### I'm astral-shard7 — nice to meet you 👋
+### I'm Tegar Hartono — nice to meet you 👋
 
-Backend engineer who likes boring infrastructure — mostly weekends. Based in North Jakarta.
+Backend engineer who likes boring infrastructure — mostly weekends. Based in North Jakarta, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Backend engineer who likes boring infrastructure — mostly weekends. Based in N
         <li>🌍 Based in North Jakarta</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Elixir-f59e0b?style=for-the-badge&logo=elixir&logoColor=white" alt="Elixir" />
-        <img src="https://img.shields.io/badge/Phoenix-f59e0b?style=for-the-badge&logo=phoenixframework&logoColor=white" alt="Phoenix" />
-        <img src="https://img.shields.io/badge/Ecto-f59e0b?style=for-the-badge&logoColor=white" alt="Ecto" />
-        <img src="https://img.shields.io/badge/Oban-f59e0b?style=for-the-badge&logoColor=white" alt="Oban" />
+        <img src="https://img.shields.io/badge/Elixir-90e36c?style=for-the-badge&logo=elixir&logoColor=white" alt="Elixir" />
+        <img src="https://img.shields.io/badge/Phoenix-90e36c?style=for-the-badge&logo=phoenixframework&logoColor=white" alt="Phoenix" />
+        <img src="https://img.shields.io/badge/Ecto-90e36c?style=for-the-badge&logoColor=white" alt="Ecto" />
+        <img src="https://img.shields.io/badge/Oban-90e36c?style=for-the-badge&logoColor=white" alt="Oban" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Backend engineer who likes boring infrastructure — mostly weekends. Based in N
 
 **Currently**
 
-- 🪄 turning a script into a tool
-- 🔬 profiling before optimising
-- 🧃 juice break, then commit
+- 🍜 hunting for the best noodles nearby
+- 🧵 joining two services with a small queue
+- 🔧 simplifying a config file
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/astral-shard7?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/astral-shard7"><img src="https://img.shields.io/badge/GitHub-@astral--shard7-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/astral-shard7"><img src="https://img.shields.io/badge/GitHub-@astral--shard7-90e36c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Welcome to my corner of GitHub — I read every issue and pull request.</sub>
